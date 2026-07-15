@@ -1,0 +1,20 @@
+2026-07-15 14:21:50,520 - INFO - === STEP 1: Fetching articles from NewsAPI (/v2/everything) ===
+2026-07-15 14:21:50,521 - INFO - Fetching articles about 'Artificial Intelligence' from 2026-07-08 to 2026-07-15
+2026-07-15 14:21:50,521 - INFO - Fetching page 1 (need 100 more articles)...
+2026-07-15 14:21:51,910 - INFO - Page 1: Found 99 articles (Total available: 3282)
+2026-07-15 14:21:51,910 - INFO - Total articles collected: 99/100
+2026-07-15 14:21:51,911 - INFO - Reached last page of results
+2026-07-15 14:21:51,911 - INFO - Total articles fetched: 99
+2026-07-15 14:21:51,911 - INFO - === STEP 2: Storing articles in database ===
+2026-07-15 14:21:52,031 - INFO - Connected to database
+2026-07-15 14:21:52,229 - INFO - Successfully stored 99 articles in database
+2026-07-15 14:21:52,231 - INFO - === STEP 3: Exporting to CSV ===
+2026-07-15 14:21:52,317 - INFO - Successfully exported 133 articles to articles_export_20260715_142152.csv
+2026-07-15 14:21:52,318 - INFO - === STEP 4: Getting statistics ===
+2026-07-15 14:21:52,384 - INFO - ==================================================
+2026-07-15 14:21:52,384 - INFO - PIPELINE COMPLETED SUCCESSFULLY!
+2026-07-15 14:21:52,384 - INFO - Articles fetched: 99
+2026-07-15 14:21:52,384 - INFO - Articles stored: 99
+2026-07-15 14:21:52,386 - INFO - Export file: articles_export_20260715_142152.csv
+2026-07-15 14:21:52,386 - INFO - Total in database: 133
+2026-07-15 14:21:52,386 - INFO - ==================================================
